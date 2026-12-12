@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #080a0f;
+    color: #f4f1ea;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #080a0f;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #232a3b;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #364059;
+  }
+}
+
+.ticket-notch-left,
+.ticket-notch-right {
+  position: relative;
+}
+
+.ticket-perforation {
+  background-image: radial-gradient(circle, rgba(244, 241, 234, 0.22) 1.5px, transparent 1.5px);
+  background-size: 10px 4px;
+  background-repeat: repeat-x;
+}
+
+@keyframes subtleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-float {
+  animation: subtleFloat 6s ease-in-out infinite;
+}
